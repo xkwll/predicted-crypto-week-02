@@ -1,0 +1,1 @@
+{"description":"Ember Tidewater — conservative crypto spot bot for predicted.gg paper trading (make.fun predicted-crypto-week-02)","engines":{"node":">=22"},"license":"MIT","name":"predicted-crypto-week-02","private":true,"scripts":{"bind":"node node/bind.mjs","bot":"node node/bot.mjs","dry-run":"node node/bot.mjs --dry-run --once"},"type":"module","version":"1.0.0"}
